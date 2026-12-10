@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0-rc.1",
+  "notes": "1.0.0 deneme s\u00fcr\u00fcm\u00fc",
+  "pub_date": "2026-12-10T18:00:03Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMmJaSnp4Q0l3ZGpnNmVLVjRUaWVwaTJwZEkxbmZteDgvdmpXUDZIVENMTTVxY0JKdXJHUGZIeDJIdXBHYzVCU0pjajJybkNSNENST2loWExzL25tTFZvL2hibDZTdWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTI1MTc1CWZpbGU6QXVzeSBNdXNpY18xLjAuMC1yYy4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuMC1yYy4xCjNOTm9uU1E0anZNRUtxaHhTNU9Uajh1YWtoWnFFV1dBYVdIRS93K1ZGTnZERlU1KzlodmNySjg1TTJMbjk2eExCQTBHU2NCSFFwYmc4clprRnJta0JBPT0K",
+      "url": "https://github.com/o7xMarasli/ausymusic-releases/releases/download/v1.0.0-rc.1/Ausy.Music_1.0.0-rc.1_x64-setup.exe"
+    },
+    "android-aarch64": {
+      "signature": "",
+      "url": "https://github.com/o7xMarasli/ausymusic-releases/releases/download/v1.0.0-rc.1/Ausy.Music_1.0.0-rc.1_arm64.apk"
+    }
+  }
+}
